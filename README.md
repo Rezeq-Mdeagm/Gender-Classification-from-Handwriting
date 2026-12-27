@@ -18,3 +18,15 @@
     - path_train         :  Folder path that contains the train set images ## THE PATH MUST BE ABSOLUTE PATH !!!! .
     - path_val             :  Folder path that contains the validation set images ## THE PATH MUST BE ABSOLUTE PATH !!!! .
     - path_test            :  Folder path that contains the test set images ## THE PATH MUST BE ABSOLUTE PATH !!!! .
+
+## Example
+
+A handwriting sample from the test set:
+
+![Handwritten Hebrew text](docs/images/sample.png)
+
+## Results
+
+The program extracts local binary pattern (LBP) features and tries four SVM settings. The best one was an RBF kernel with radius 3 and 24 points. It reached 70.8% accuracy on the validation set and 68.6% on the test set (48 of 70 images).
+
+![Confusion matrix for the test set](docs/images/confusion-matrix.png)
